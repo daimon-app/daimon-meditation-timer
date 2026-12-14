@@ -330,31 +330,31 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
   <div class="logo">DAIMON</div>
 
   <div class="tool-grid">
-    <div class="tool-card cut" onclick="startSession(30,'secs','断ち切り')">
+    <div class="tool-card cut" role="button" tabindex="0" onclick="startSession(30,'secs','断ち切り')">
       <div class="tool-num">30</div><div class="tool-unit">秒</div>
     </div>
-    <div class="tool-card" onclick="startSession(1,'min','一息リセット')">
+    <div class="tool-card" role="button" tabindex="0" onclick="startSession(1,'min','一息リセット')">
       <div class="tool-num">1</div><div class="tool-unit">分</div>
     </div>
-    <div class="tool-card" onclick="startSession(3,'min','現場呼吸')">
+    <div class="tool-card" role="button" tabindex="0" onclick="startSession(3,'min','現場呼吸')">
       <div class="tool-num">3</div><div class="tool-unit">分</div>
     </div>
-    <div class="tool-card" onclick="startSession(5,'min','集中戻し')">
+    <div class="tool-card" role="button" tabindex="0" onclick="startSession(5,'min','集中戻し')">
       <div class="tool-num">5</div><div class="tool-unit">分</div>
     </div>
-    <div class="tool-card" onclick="startSession(10,'min','精度回復')">
+    <div class="tool-card" role="button" tabindex="0" onclick="startSession(10,'min','精度回復')">
       <div class="tool-num">10</div><div class="tool-unit">分</div>
     </div>
-    <div class="tool-card" onclick="startSession(20,'min','深い整え')">
+    <div class="tool-card" role="button" tabindex="0" onclick="startSession(20,'min','深い整え')">
       <div class="tool-num">20</div><div class="tool-unit">分</div>
     </div>
-    <div class="tool-card" onclick="startSession(25,'min','ストレス耐性')">
+    <div class="tool-card" role="button" tabindex="0" onclick="startSession(25,'min','ストレス耐性')">
       <div class="tool-num">25</div><div class="tool-unit">分</div>
     </div>
-    <div class="tool-card sleep" onclick="showScreen('sleepSelect')">
+    <div class="tool-card sleep" role="button" tabindex="0" onclick="showScreen('sleepSelect')">
       <div class="tool-icon">◐</div><div class="tool-unit">眠れない時</div>
     </div>
-    <div class="tool-card break" onclick="openBreakSetup()">
+    <div class="tool-card break" role="button" tabindex="0" onclick="openBreakSetup()">
       <div class="tool-icon">↺</div><div class="tool-unit">休憩</div>
     </div>
   </div>
@@ -380,7 +380,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
     <button class="sound-type-btn" data-sound="silent" onclick="setSoundType('silent')">無音</button>
   </div>
 
-  <div class="sound-toggle count-sound-toggle on" onclick="toggleCountSound()" style="margin-top:0;margin-bottom:14px;">
+  <div class="sound-toggle count-sound-toggle on" role="button" tabindex="0" onclick="toggleCountSound()" style="margin-top:0;margin-bottom:14px;">
     🔔 &nbsp;カウント音 — ON
   </div>
 
@@ -393,7 +393,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <!-- ===== HISTORY (記録) ===== -->
 <div id="history" class="screen">
-  <div class="session-back" onclick="goHome()">
+  <div class="session-back" role="button" tabindex="0" onclick="goHome()">
     <span class="arrow">←</span> 戻る
   </div>
   <div class="info-wrap">
@@ -406,7 +406,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <!-- ===== INFO (時間別効果) ===== -->
 <div id="info" class="screen">
-  <div class="session-back" onclick="goHome()">
+  <div class="session-back" role="button" tabindex="0" onclick="goHome()">
     <span class="arrow">←</span> 戻る
   </div>
 
@@ -453,7 +453,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <!-- ===== SESSION ===== -->
 <div id="session" class="screen">
-  <div class="session-back" onclick="cancelSession()">
+  <div class="session-back" role="button" tabindex="0" onclick="cancelSession()">
     <span class="arrow">←</span> 戻る
   </div>
 
@@ -472,7 +472,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
   <div class="session-one-line" id="sessionOneLine">—</div>
 
-  <div class="sound-toggle" id="soundToggle" onclick="toggleSound()" style="margin-top:20px;">
+  <div class="sound-toggle" id="soundToggle" role="button" tabindex="0" onclick="toggleSound()" style="margin-top:20px;">
     ♪ &nbsp;自然音 — OFF
   </div>
 
@@ -501,7 +501,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 <!-- ===== SLEEP ===== -->
 <!-- ===== SLEEP SELECT (終了時間選択) ===== -->
 <div id="sleepSelect" class="screen">
-  <div class="session-back" onclick="goHome()">
+  <div class="session-back" role="button" tabindex="0" onclick="goHome()">
     <span class="arrow">←</span> 戻る
   </div>
   <div class="sleep-deco">SLEEP MODE</div>
@@ -520,7 +520,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
   <div class="sleep-msg">そのまま、横になっていい。<br>音だけが続く。</div>
   <div class="sleep-elapsed" id="sleepElapsed">00:00</div>
   <div class="sleep-remaining" id="sleepRemaining"></div>
-  <div class="sound-toggle on" id="sleepSoundToggle" onclick="toggleSleepSound()">
+  <div class="sound-toggle on" id="sleepSoundToggle" role="button" tabindex="0" onclick="toggleSleepSound()">
     ♪ &nbsp;自然音 — ON
   </div>
   <div class="session-actions" style="margin-top:32px;max-width:320px;">
@@ -530,7 +530,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <!-- ===== BREAK SETUP (休憩前: 次の一手を入力) ===== -->
 <div id="breakSetup" class="screen genba">
-  <div class="session-back genba-back" onclick="goHome()">
+  <div class="session-back genba-back" role="button" tabindex="0" onclick="goHome()">
     <span class="arrow">←</span> 戻る
   </div>
 
@@ -558,7 +558,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <!-- ===== BREAK SESSION (休憩中) ===== -->
 <div id="breakSession" class="screen genba">
-  <div class="session-back genba-back" onclick="cancelBreak()">
+  <div class="session-back genba-back" role="button" tabindex="0" onclick="cancelBreak()">
     <span class="arrow">←</span> 戻る
   </div>
 
@@ -1246,11 +1246,17 @@ function handleReturnToForeground() {
   }
 }
 
+// 休憩・眠れない時も、戻った瞬間に実時間で追いつく
+function handleOtherTimersOnReturn() {
+  if (breakTimer && !breakPaused) breakTick();
+  if (sleepInterval) sleepTick();
+}
+
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') handleReturnToForeground();
+  if (document.visibilityState === 'visible') { handleReturnToForeground(); handleOtherTimersOnReturn(); }
 });
-window.addEventListener('focus', handleReturnToForeground);
-window.addEventListener('pageshow', handleReturnToForeground);
+window.addEventListener('focus', () => { handleReturnToForeground(); handleOtherTimersOnReturn(); });
+window.addEventListener('pageshow', () => { handleReturnToForeground(); handleOtherTimersOnReturn(); });
 
 function updateTimeDisplay() {
   const m = Math.floor(remainingSeconds / 60);
@@ -1334,10 +1340,15 @@ async function finishSession() {
 let sleepDurationMin = 0; // 0 = 手動停止
 let sleepFadeStarted = false;
 
+let sleepStartTime = 0;      // 開始の絶対時刻（Date.now()基準, ms）
+let sleepFadeIv = null;
+
 function startSleep(durationMin) {
   sleepSeconds = 0;
   sleepDurationMin = durationMin;
   sleepFadeStarted = false;
+  sleepStartTime = Date.now();
+  if (sleepFadeIv) { clearInterval(sleepFadeIv); sleepFadeIv = null; }
   showScreen('sleep');
 
   const el = document.getElementById('sleepSoundToggle');
@@ -1347,44 +1358,47 @@ function startSleep(durationMin) {
 
   updateSleepElapsed();
   if (sleepInterval) clearInterval(sleepInterval);
-  sleepInterval = setInterval(() => {
-    sleepSeconds++;
-    updateSleepElapsed();
+  sleepInterval = setInterval(sleepTick, 1000);
+}
 
-    if (sleepDurationMin > 0) {
-      const totalSec = sleepDurationMin * 60;
-      const remainingSec = totalSec - sleepSeconds;
-      const fadeStartSec = 5 * 60; // 最後5分
+// 経過時間は毎回「開始時刻からの実時間」で計算する（間引き・スリープで遅れない）
+function sleepTick() {
+  if (!sleepInterval) return;
+  sleepSeconds = Math.max(0, Math.floor((Date.now() - sleepStartTime) / 1000));
+  updateSleepElapsed();
 
-      // 最後5分でフェードアウト開始（無音モードでは不要）
-      if (remainingSec <= fadeStartSec && remainingSec > 0 && !sleepFadeStarted && noiseNode && noiseNode.type !== 'silent') {
-        sleepFadeStarted = true;
+  if (sleepDurationMin > 0) {
+    const totalSec = sleepDurationMin * 60;
+    const remainingSec = totalSec - sleepSeconds;
+    const fadeStartSec = 5 * 60; // 最後5分
 
-        if (noiseNode.type === 'file') {
-          const startVol = noiseNode.audioEl.volume;
-          const steps = Math.min(60, remainingSec);
-          const stepTime = (remainingSec * 1000) / steps;
-          let i = 0;
-          const iv = setInterval(() => {
-            i++;
-            if (!noiseNode) { clearInterval(iv); return; }
-            noiseNode.audioEl.volume = Math.max(0, startVol * (1 - i / steps));
-            if (i >= steps) clearInterval(iv);
-          }, stepTime);
-        } else {
-          const now = audioCtx.currentTime;
-          noiseNode.gain.gain.cancelScheduledValues(now);
-          noiseNode.gain.gain.setValueAtTime(noiseNode.gain.gain.value, now);
-          noiseNode.gain.gain.linearRampToValueAtTime(0, now + remainingSec);
-          if (bigWaveTimer) { clearTimeout(bigWaveTimer); bigWaveTimer = null; }
-        }
-      }
-
-      if (remainingSec <= 0) {
-        endSleep();
+    if (remainingSec <= fadeStartSec && remainingSec > 0 && !sleepFadeStarted && noiseNode && noiseNode.type !== 'silent') {
+      sleepFadeStarted = true;
+      const endAt = sleepStartTime + totalSec * 1000;
+      if (noiseNode.type === 'file') {
+        const startVol = noiseNode.audioEl.volume;
+        const fadeFrom = Date.now();
+        const fadeMs = Math.max(1, endAt - fadeFrom);
+        // 音量も実時間から計算（復帰時に正しい音量へ追いつく）
+        sleepFadeIv = setInterval(() => {
+          if (!noiseNode || !noiseNode.audioEl) { clearInterval(sleepFadeIv); sleepFadeIv = null; return; }
+          const r = Math.min(1, (Date.now() - fadeFrom) / fadeMs);
+          noiseNode.audioEl.volume = Math.max(0, startVol * (1 - r));
+          if (r >= 1) { clearInterval(sleepFadeIv); sleepFadeIv = null; }
+        }, 1000);
+      } else {
+        const now = audioCtx.currentTime;
+        noiseNode.gain.gain.cancelScheduledValues(now);
+        noiseNode.gain.gain.setValueAtTime(noiseNode.gain.gain.value, now);
+        noiseNode.gain.gain.linearRampToValueAtTime(0, now + remainingSec);
+        if (bigWaveTimer) { clearTimeout(bigWaveTimer); bigWaveTimer = null; }
       }
     }
-  }, 1000);
+
+    if (remainingSec <= 0) {
+      endSleep();
+    }
+  }
 }
 
 function updateSleepElapsed() {
@@ -1407,6 +1421,8 @@ function updateSleepElapsed() {
 function endSleep() {
   if (sleepInterval) clearInterval(sleepInterval);
   sleepInterval = null;
+  if (sleepFadeIv) { clearInterval(sleepFadeIv); sleepFadeIv = null; }
+  if (sleepDurationMin > 0) sleepSeconds = Math.min(sleepSeconds, sleepDurationMin * 60);
   stopAllAudio();
 
   // 履歴保存（1分以上の場合のみ記録）
@@ -1434,6 +1450,8 @@ let breakTimer = null;
 let breakTotalSeconds = 0;
 let breakRemainingSeconds = 0;
 let breakPaused = false;
+let breakEndTime = 0;          // 終了予定の絶対時刻（Date.now()基準, ms）
+let breakPausedRemainingMs = 0;
 
 function openBreakSetup() {
   nextActionText = '';
@@ -1455,6 +1473,7 @@ function startBreak(minutes) {
   breakTotalSeconds = minutes * 60;
   breakRemainingSeconds = breakTotalSeconds;
   breakPaused = false;
+  breakEndTime = Date.now() + breakTotalSeconds * 1000;
 
   document.getElementById('breakPauseBtn').textContent = '一旦止める';
   document.getElementById('breakTimerState').textContent = '整える';
@@ -1467,11 +1486,13 @@ function startBreak(minutes) {
 }
 
 function breakTick() {
-  if (breakPaused) return;
-  breakRemainingSeconds--;
+  if (breakPaused || !breakTimer) return;
+  const prev = breakRemainingSeconds;
+  // 残りは毎回「終了予定時刻 − 今」で計算する（間引き・スリープで遅れない）
+  breakRemainingSeconds = Math.max(0, Math.ceil((breakEndTime - Date.now()) / 1000));
   updateBreakDisplay();
 
-  if (breakRemainingSeconds <= 5 && breakRemainingSeconds >= 1) {
+  if (breakRemainingSeconds <= 5 && breakRemainingSeconds >= 1 && breakRemainingSeconds !== prev) {
     playBeep();
   }
 
@@ -1494,6 +1515,11 @@ function updateBreakDisplay() {
 
 function toggleBreakPause() {
   breakPaused = !breakPaused;
+  if (breakPaused) {
+    breakPausedRemainingMs = Math.max(0, breakEndTime - Date.now());
+  } else {
+    breakEndTime = Date.now() + breakPausedRemainingMs;
+  }
   document.getElementById('breakPauseBtn').textContent = breakPaused ? '再開する' : '一旦止める';
   document.getElementById('breakTimerState').textContent = breakPaused ? '一時停止中' : '整える';
 }
@@ -1529,6 +1555,14 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./service-worker.js').catch(() => {});
   });
 }
+</script>
+<script>
+// F-003: role="button" の要素を Enter / Space でも押せるようにする
+document.addEventListener('keydown', (e) => {
+  const el = e.target;
+  if (!el || !el.matches || !el.matches('[role="button"]')) return;
+  if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); el.click(); }
+});
 </script>
 </body>
 </html>

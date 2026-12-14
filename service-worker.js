@@ -1,7 +1,7 @@
 // DAIMON Service Worker
 // オフラインでも開けるようにキャッシュする
 
-const CACHE_NAME = 'daimon-v5';
+const CACHE_NAME = 'daimon-v6';
 const ASSETS = [
   './',
   './index.html',
